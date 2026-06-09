@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="PolygonConsole.Tests/PolygonConsole.Tests.csproj" />
+  <Project Path="PolygonConsole/PolygonConsole.csproj" />
+</Solution>
